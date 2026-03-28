@@ -1,0 +1,17 @@
+<div class="container mt-4">
+  <h2 class="mb-4">Lista de Usuários</h2>
+
+  <div class="row">
+    <div class="col-md-4 mb-3" *ngFor="let user of users">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title">{{ user.name }}</h5>
+          <p class="card-text">
+            📧 {{ user.email }} <br>
+            📞 {{ user.phone }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
